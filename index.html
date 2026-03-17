@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Agriculture Hub</title>
+<link rel="stylesheet" href="style.css">
+
+<script>
+
+function calculateYield(){
+
+var area=document.getElementById("area").value;
+var yieldPerAcre=document.getElementById("yield").value;
+
+var result=area*yieldPerAcre;
+
+document.getElementById("result").innerHTML=
+"Estimated Crop Yield : "+result+" Quintals";
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+🌾 AGRICULTURE HUB
+</header>
+
+<nav>
+<a href="#sowing">Sowing</a>
+<a href="#harvesting">Harvesting</a>
+<a href="#calculator">Calculator</a>
+<a href="#schemes">Schemes</a>
+<a href="#loans">Loans</a>
+<a href="#tools">Instruments</a>
+<a href="#weather">Weather</a>
+<a href="#fertilizers">Fertilizers</a>
+</nav>
+
+<!-- Sowing -->
+
+<section id="sowing">
+
+<h2>🌱 Sowing Seasons</h2>
+
+<img src="kharif.jpg">
+<img src="rabi.jpg">
+<img src="zaid.jpg">
+<img src="sowing3333.jpg">
+<img src="sowing22222.jpg">
+
+<p>
+Sowing is the process of planting seeds in soil to grow crops.
+In India there are three major cropping seasons.
+</p>
+
+<ul>
+
+<li><b>Kharif Season</b> – June to October (Rice, Cotton, Maize)</li>
+
+<li><b>Rabi Season</b> – October to March (Wheat, Mustard, Barley)</li>
+
+<li><b>Zaid Season</b> – March to June (Watermelon, Cucumber)</li>
+
+</ul>
+
+</section>
+
+<!-- Harvesting -->
+
+<section id="harvesting">
+
+<h2>🌾 Harvesting Season</h2>
+
+<img src="harv.jpg">
+<img src="harvv.jpg">
+<img src="harvvv.jpg">
+<img src="harvvvv.jpg">
+<img src="harvvvvv.jpg">
+
+<p>
+Harvesting is the process of cutting and collecting mature crops from the field.
+</p>
+
+<ul>
+
+<li>Rice – September to November</li>
+
+<li>Wheat – March to April</li>
+
+<li>Maize – July to September</li>
+
+<li>Cotton – October to January</li>
+
+</ul>
+
+</section>
+
+<!-- Loans -->
+
+<section id="loans">
+
+<h2>💰 Agriculture Loans</h2>
+
+<img src="loanss.jpg">
+<img src="loansss.jpg">
+<img src="loanssss.jpg">
+<img src="loansssss.jpg">
+<img src="loanssssss.jpg">
+
+<p>Farmers can get loans for seeds, fertilizers, and equipment.</p>
+
+<ul>
+<li>Kisan Credit Card Loan</li>
+<li>Crop Loan</li>
+<li>Farm Mechanization Loan</li>
+<li>Irrigation Loan</li>
+</ul>
+
+</section>
+
+<!-- Schemes -->
+
+<section id="schemes">
+
+<h2>🏛 Agriculture Government Schemes</h2>
+
+<img src="schemes.jpg">
+<img src="schemess.jpg">
+<img src="schemesss.jpg">
+<img src="schemessss.jpg">
+<img src="scheme33333.jpg">
+
+<p>Government provides many schemes to support farmers financially and technically.</p>
+
+<ul>
+
+<li><b>PM-KISAN Scheme</b> – ₹6000 yearly financial support to farmers.</li>
+
+<li><b>Pradhan Mantri Fasal Bima Yojana</b> – Crop insurance against natural disasters.</li>
+
+<li><b>Soil Health Card Scheme</b> – Provides soil testing and nutrient advice.</li>
+
+<li><b>PM Krishi Sinchai Yojana</b> – Improves irrigation facilities.</li>
+
+<li><b>e-NAM</b> – Online market platform for farmers to sell crops.</li>
+
+</ul>
+
+</section>
+
+<!-- Instruments -->
+
+<section id="tools">
+
+<h2>🚜 Agricultural Instruments</h2>
+
+<img src="instruments2.jpg">
+<img src="harvester.jpg">
+<img src="tractor.jpg">
+<img src="drone.jpg">
+<img src="spreader.jpg">
+
+<ul>
+
+<li>Tractor – Used for ploughing and transportation.</li>
+
+<li>Plough – Used for turning soil.</li>
+
+<li>Seed Drill – Used for sowing seeds.</li>
+
+<li>Harvester – Used to harvest crops.</li>
+
+<li>Sprayer – Used to spray pesticides.</li>
+
+</ul>
+
+</section>
+
+<!-- Weather -->
+
+
+<section id="weather">
+
+<h2>🌧️ Live Weather</h2>
+
+<img src="summer.jpg">
+<img src="winter.jpg">
+<img src="rainy.jpg">
+<img src="spring.jpg">
+<img src="autumnn.jpg">
+
+
+
+<input type="text" id="city" placeholder="Enter City">
+<button onclick="getWeather()">Check Weather</button>
+
+<p id="weatherResult"></p>
+
+</section>
+
+<!-- Fertilizers -->
+
+<section id="fertilizers">
+
+<h2>🌿 Fertilizers</h2>
+
+<img src="fertilizerssss.jpg">
+<img src="fertilizerssssssss.jpg">
+<img src="fer1.jpg">
+<img src="fertilizerssssss.jpg">
+<img src="fertilizers2.jpg">
+
+<p>
+Fertilizers provide nutrients for plant growth.
+</p>
+
+<ul>
+
+<li>Organic Fertilizers – Compost, Manure</li>
+
+<li>Nitrogen Fertilizers – Urea</li>
+
+<li>Phosphorus Fertilizers – DAP</li>
+
+<li>Potassium Fertilizers – MOP</li>
+
+</ul>
+</section>
+
+<!-- Calculator -->
+
+<section id="calculator">
+
+<h2>🧮 Crop Yield Calculator</h2>
+
+<div class="calculator">
+
+<p>Enter Farm Area (Acres)</p>
+<input type="number" id="area">
+
+<p>Yield per Acre (Quintals)</p>
+<input type="number" id="yield">
+
+<br><br>
+
+<button onclick="calculateYield()">Calculate</button>
+
+<h3 id="result"></h3>
+
+</div>
+
+</section>
+
+
+<section id="feedback">
+
+<h2>📝 Farmer Feedback Form</h2>
+
+<img src="feedback2.jpg">
+
+<p>We value your feedback. Please share your suggestions to improve our Agriculture Hub.</p>
+
+<form>
+
+<label>Full Name</label><br>
+<input type="text" placeholder="Enter your name" required><br><br>
+
+<label>Email</label><br>
+<input type="email" placeholder="Enter your email" required><br><br>
+
+<label>Mobile Number</label><br>
+<input type="tel" placeholder="Enter phone number"><br><br>
+
+<label>Your Feedback</label><br>
+<textarea rows="5" cols="40" placeholder="Write your feedback"></textarea><br><br>
+
+<label>Rate Our Website</label><br>
+<select>
+<option>Excellent</option>
+<option>Very Good</option>
+<option>Good</option>
+<option>Average</option>
+<option>Poor</option>
+</select>
+
+<br><br>
+
+<button type="submit">Submit Feedback</button>
+
+</form>
+
+</section>
+
+<section id="contact">
+
+<h2>📞 Contact Us</h2>
+
+<img src="contact2.jpg">
+
+<p>If you need help regarding agriculture information, schemes, or tools, contact us.</p>
+
+<h3>📍 Address</h3>
+<p>Agriculture Support Center, India</p>
+
+<h3>📞 Phone</h3>
+<p>+91 9876543210</p>
+
+<h3>📧 Email</h3>
+<p>agriculturehub@gmail.com</p>
+
+<h3>🌐 Website</h3>
+<p>www.agriculturehub.in</p>
+
+<h3>🕒 Working Hours</h3>
+<p>Monday – Saturday : 9:00 AM – 6:00 PM</p>
+
+</section>
+
+<footer>
+
+Agriculture Hub Project 🌾 | Designed for Educational Purpose
+
+</footer>
+
+</body>
+</html>

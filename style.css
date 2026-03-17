@@ -1,0 +1,76 @@
+body{
+font-family: Arial;
+background: linear-gradient(to right,#a8e063,#56ab2f);
+margin:0;
+}
+
+header{
+background:#2e7d32;
+color:white;
+text-align:center;
+padding:25px;
+font-size:35px;
+}
+
+nav{
+background:#1b5e20;
+text-align:center;
+padding:10px;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+section{
+background:white;
+margin:20px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+h2{
+color:#2e7d32;
+}
+
+img{
+width:250px;
+border-radius:10px;
+margin:10px;
+}
+
+.calculator{
+background:#e8f5e9;
+padding:20px;
+border-radius:10px;
+}
+
+button{
+background:#2e7d32;
+color:white;
+border:none;
+padding:10px 20px;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1b5e20;
+}
+
+footer{
+background:#1b5e20;
+color:white;
+text-align:center;
+padding:10px;
+}
